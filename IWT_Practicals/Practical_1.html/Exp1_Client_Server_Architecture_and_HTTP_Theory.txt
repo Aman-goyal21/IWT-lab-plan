@@ -1,0 +1,55 @@
+Experiment No. 1
+Aim:
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Theory:
+1. Client-Server Architecture:
+   Client-Server Architecture is a network model in which work is divided between two parts:
+   - Client: A device or software (such as Chrome or Firefox) that requests data or services from a server.
+   - Server: A computer (such as Apache or Nginx) that receives the client's request, processes it, and sends back a response.
+   Example: When you open Google in your browser, your browser is the client and Google's computer is the server.
+
+2. Working:
+   1. The user enters a URL in the browser.
+   2. DNS (Domain Name System) finds the IP address of the server.
+   3. The browser sends an HTTP request to the server.
+   4. The server processes the request.
+   5. The server sends an HTTP response back.
+   6. The browser displays the response (HTML, CSS, JavaScript) on the screen.
+
+3. Diagram:
+   CLIENT (Browser)  --- HTTP Request (GET) --->  SERVER
+   CLIENT (Browser)  <-- HTTP Response (200 OK) - SERVER
+
+4. HTTP:
+   HTTP (HyperText Transfer Protocol) is the set of rules used for communication between a client and a server. Its secure version is called HTTPS.
+
+5. Parts of an HTTP Request:
+   - Request Line: Method, URL and HTTP version (e.g., GET /index.html HTTP/1.1)
+   - Headers: Extra information such as browser name and language
+   - Body: Data sent to the server (mostly used in POST requests)
+
+6. Parts of an HTTP Response:
+   - Status Line: HTTP version and status code (e.g., HTTP/1.1 200 OK)
+   - Headers: Information such as Content-Type and Content-Length
+   - Body: The actual data (HTML, JSON, image, etc.)
+
+7. Common HTTP Methods:
+   - GET: Retrieve data from the server
+   - POST: Send data to the server
+   - PUT: Update existing data
+   - DELETE: Delete data
+
+8. Common Status Codes:
+   - 200: OK (request successful)
+   - 301: Moved Permanently
+   - 404: Not Found
+   - 500: Internal Server Error
+
+9. Browser Developer Tools:
+   Developer Tools is a built-in browser tool, opened by pressing F12. Its Network tab shows every request made by a page, including the method, status code, headers, and the response received from the server.
+
+10. Advantages of Client-Server Architecture:
+    - Data is stored in one place, so it is easy to manage.
+    - It provides better security.
+    - One server can serve many clients at the same time.

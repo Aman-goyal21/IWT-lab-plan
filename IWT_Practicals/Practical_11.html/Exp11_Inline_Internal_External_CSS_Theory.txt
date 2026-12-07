@@ -1,0 +1,9 @@
+Experiment No. 11
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Concepts Used:
+- Three ways to apply CSS:
+  1. Inline CSS (style="..." attribute on <h1> using Hex colors, text-transform, letter-spacing).
+  2. Internal CSS (<style> block in <head> using element and class selectors, px/rem units, RGB colors, line-height, text-align).
+  3. External CSS (linked via <link rel="stylesheet" href="style11.css"> using ID selector, HSL colors, font-weight, font-style, text-decoration, word-spacing).

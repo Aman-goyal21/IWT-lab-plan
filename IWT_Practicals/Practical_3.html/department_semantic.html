@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Computer Science and Engineering</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f8fb;
+            color: #333;
+        }
+        header {
+            background-color: #1a5276;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        nav {
+            background-color: #2e86c1;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 14px 22px;
+        }
+        nav a:hover {
+            background-color: #1a5276;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+        main {
+            flex: 3;
+        }
+        aside {
+            flex: 1;
+            background-color: #fef9e7;
+            border-left: 4px solid #f39c12;
+            padding: 15px;
+            height: fit-content;
+        }
+        section {
+            background-color: white;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        article {
+            border-left: 4px solid #2e86c1;
+            padding-left: 12px;
+            margin-bottom: 15px;
+        }
+        footer {
+            background-color: #1a5276;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        footer a {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header: department name and tagline -->
+    <header>
+        <h1>Department of Computer Science and Engineering</h1>
+        <p><em>Learn. Build. Innovate.</em></p>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#faculty">Faculty</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Main content of the page -->
+        <main>
+            <!-- About section -->
+            <section id="about">
+                <h2>About the Department</h2>
+                <p>
+                    The Department of Computer Science and Engineering offers
+                    quality education in programming, web technologies, databases
+                    and artificial intelligence. Our aim is to prepare students
+                    for a successful career in the software industry.
+                </p>
+            </section>
+
+            <!-- Courses section: each course is an article -->
+            <section id="courses">
+                <h2>Courses Offered</h2>
+                <article>
+                    <h3>B.Tech in Computer Science and Engineering</h3>
+                    <p>Duration: 4 years. Covers programming, data structures, web technologies and networking.</p>
+                </article>
+                <article>
+                    <h3>Introduction to Web Technologies</h3>
+                    <p>A first-year course on HTML5, CSS3 and Bootstrap for building modern websites.</p>
+                </article>
+                <article>
+                    <h3>Data Structures and Algorithms</h3>
+                    <p>Teaches how to store, organize and process data efficiently.</p>
+                </article>
+            </section>
+
+            <!-- Faculty section: faculty member is an article -->
+            <section id="faculty">
+                <h2>Our Faculty</h2>
+                <article>
+                    <h3>Dr. Abhishek Khanna</h3>
+                    <p>Faculty member, Department of Computer Science and Engineering.</p>
+                </article>
+            </section>
+        </main>
+
+        <!-- Aside: side content -->
+        <aside>
+            <h2>Notices</h2>
+            <ul>
+                <li>Mid-semester exams start next month.</li>
+                <li>Web Technologies practical file submission is due soon.</li>
+                <li>Coding contest on Friday.</li>
+            </ul>
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#courses">View Courses</a></li>
+                <li><a href="#faculty">Meet Faculty</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Footer: contact details -->
+    <footer id="contact">
+        <p>Department of Computer Science and Engineering</p>
+        <p>Email: <a href="mailto:aman0647.becse26@chitkara.edu.in">aman0647.becse26@chitkara.edu.in</a></p>
+        <p><small>&copy; 2026 Department of CSE. All rights reserved.</small></p>
+        <p><a href="#about">Back to top</a></p>
+    </footer>
+</body>
+</html>

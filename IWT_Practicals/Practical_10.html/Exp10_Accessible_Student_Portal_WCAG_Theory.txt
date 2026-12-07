@@ -1,0 +1,10 @@
+Experiment No. 10
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Concepts Used:
+- Skip-to-content link (<a class="skip" href="#main">) for keyboard and screen-reader users.
+- ARIA landmarks (<nav aria-label="Main navigation">).
+- High-contrast color scheme (#000000, #ffffff, #0b2e4f) and readable typography (18px, line-height 1.6).
+- High-visibility focus indicators (outline: 4px solid #ff9800 on :focus).
+- Grouped form controls with <fieldset> and <legend>, explicit <label for="..."> associations, and meaningful alt text on images.

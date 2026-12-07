@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form with Validation</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f8fb; }
+        header { background-color: #1a5276; color: white; text-align: center; padding: 20px; }
+        main { max-width: 600px; margin: 20px auto; background-color: white; padding: 20px 30px; border-radius: 8px; }
+        label { display: block; margin-top: 12px; }
+        input, select, textarea { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #999; border-radius: 4px; box-sizing: border-box; }
+        input[type="radio"], input[type="checkbox"] { width: auto; }
+        .option { display: inline; margin-right: 12px; }
+        small { color: #666; }
+        button { padding: 10px 20px; border: none; border-radius: 5px; color: white; margin-top: 15px; }
+        button[type="submit"] { background-color: #1e8449; }
+        button[type="reset"] { background-color: #c0392b; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Registration Portal</h1>
+        <p>Fields marked with * are compulsory</p>
+    </header>
+    <main>
+        <form action="#" method="post">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required minlength="3" maxlength="50"
+                   pattern="[A-Za-z ]+" title="Use only letters and spaces.">
+            <small>Letters only, 3 to 50 characters</small>
+
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required maxlength="10"
+                   pattern="[6-9][0-9]{9}" title="Enter a 10 digit number starting with 6, 7, 8 or 9.">
+            <small>10 digits, starting with 6, 7, 8 or 9</small>
+
+            <label for="dob">Date of Birth *</label>
+            <input type="date" id="dob" name="dob" required min="1996-01-01" max="2009-12-31">
+
+            <label for="age">Age *</label>
+            <input type="number" id="age" name="age" required min="17" max="30">
+            <small>Between 17 and 30</small>
+
+            <label for="password">Password *</label>
+            <input type="password" id="password" name="password" required minlength="8" maxlength="20">
+            <small>8 to 20 characters</small>
+
+            <label for="course">Course *</label>
+            <select id="course" name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="cse">B.Tech CSE</option>
+                <option value="it">B.Tech IT</option>
+                <option value="bca">BCA</option>
+            </select>
+
+            <label for="marks">12th Percentage *</label>
+            <input type="number" id="marks" name="marks" required min="0" max="100" step="0.01">
+
+            <label for="profile">Profile Link (optional)</label>
+            <input type="url" id="profile" name="profile" placeholder="https://www.example.com">
+
+            <label for="pin">PIN Code *</label>
+            <input type="text" id="pin" name="pin" required maxlength="6"
+                   pattern="[0-9]{6}" title="Enter exactly 6 digits.">
+
+            <label for="address">Address *</label>
+            <textarea id="address" name="address" rows="3" required minlength="10" maxlength="200"></textarea>
+
+            <label>Gender *</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male" class="option">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female" class="option">Female</label>
+
+            <label>
+                <input type="checkbox" name="terms" required> I confirm the details are correct *
+            </label>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </form>
+    </main>
+</body>
+</html>

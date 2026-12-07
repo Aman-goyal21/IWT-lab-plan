@@ -1,0 +1,9 @@
+Experiment No. 8
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Concepts Used:
+- SEO Meta Tags: <meta name="description">, <meta name="keywords">, <meta name="author">, <meta name="robots" content="index, follow">.
+- Descriptive <title> tag for browser tabs and search engine snippets.
+- Inline SVG Favicon using <link rel="icon" href="data:image/svg+xml,...">.
+- Single primary <h1> heading followed by logical <h2> and <h3> section/article headings for semantic search indexing.

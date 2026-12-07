@@ -1,0 +1,11 @@
+Experiment No. 16
+Aim:
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Concepts Used:
+- Pseudo-classes: :hover, :focus, :active, :nth-child(odd), :nth-child(even).
+- Pseudo-elements:
+  * h1::before ("FEATURED ") and h1::after (decorative underline bar).
+  * .intro::first-letter (drop-cap styling).
+  * blockquote::before and blockquote::after (quotation marks).
+  * li::before (checkmark icon), a::after (external arrow), label::after (required asterisk *), button::after (arrow).

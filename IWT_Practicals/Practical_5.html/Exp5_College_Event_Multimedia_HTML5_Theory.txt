@@ -1,0 +1,9 @@
+Experiment No. 5
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Concepts Used:
+- <figure> and <figcaption> for semantic image presentation with captions.
+- <img> with src, alt, and width attributes.
+- <audio controls> with multiple <source> formats (audio/mpeg, audio/ogg) and fallback text.
+- <video controls width poster> with multiple <source> formats (video/mp4, video/ogg) and fallback text.

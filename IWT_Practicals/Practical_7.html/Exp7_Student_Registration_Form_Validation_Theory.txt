@@ -1,0 +1,10 @@
+Experiment No. 7
+Aim:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Concepts Used:
+- required: Enforces mandatory form fields before submission.
+- pattern & title: Regular expression validation (e.g., [A-Za-z ]+ for names, [6-9][0-9]{9} for Indian mobile numbers, [0-9]{6} for PIN codes).
+- minlength & maxlength: Restricts character length on text, password, and textarea inputs.
+- min, max, & step: Constrains date ranges (DOB), integer bounds (Age 17-30), and decimal precision (12th percentage step="0.01").
+- Specialized input types: type="email", type="tel", type="date", type="number", type="url".

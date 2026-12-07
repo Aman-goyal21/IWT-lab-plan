@@ -1,0 +1,11 @@
+Experiment No. 2
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Concepts Used:
+- HTML5 boilerplate: <!DOCTYPE html>, <html lang="en">, <head>, <meta charset="UTF-8">, <meta name="viewport">, <title>, <body>
+- Heading hierarchy: <h1> through <h6>
+- Paragraphs (<p>) and line breaks (<br>)
+- Text formatting elements: <b>, <strong>, <i>, <em>, <u>, <mark>, <small>, <del>, <ins>, <sub>, <sup>
+- HTML comments: <!-- ... -->
+- Hyperlinks: external links (target="_blank"), email links (mailto:), and internal anchor links (#about, #top)

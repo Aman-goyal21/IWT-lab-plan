@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f8fb; }
+        header { background-color: #1a5276; color: white; text-align: center; padding: 20px; }
+        main { max-width: 600px; margin: 20px auto; background-color: white; padding: 20px 30px; border-radius: 8px; }
+        label { display: block; margin-top: 12px; }
+        input[type="text"], input[type="email"], input[type="password"], select, textarea {
+            width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #999; border-radius: 4px; box-sizing: border-box;
+        }
+        .option { display: inline; margin-right: 12px; }
+        button { padding: 10px 20px; border: none; border-radius: 5px; color: white; margin-top: 15px; background-color: #2e86c1; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Registration Portal</h1>
+    </header>
+    <main>
+        <form action="#" method="post">
+            <!-- Text fields -->
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@college.edu">
+
+            <!-- Password field -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Create a password">
+
+            <!-- Radio buttons -->
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male" class="option">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female" class="option">Female</label>
+
+            <!-- Dropdown list -->
+            <label for="course">Course:</label>
+            <select id="course" name="course">
+                <option value="">-- Select Course --</option>
+                <option value="cse">B.Tech CSE</option>
+                <option value="it">B.Tech IT</option>
+                <option value="bca">BCA</option>
+            </select>
+
+            <!-- Checkboxes -->
+            <label>Interests:</label>
+            <input type="checkbox" id="web" name="interest" value="web">
+            <label for="web" class="option">Web Development</label>
+            <input type="checkbox" id="ai" name="interest" value="ai">
+            <label for="ai" class="option">Artificial Intelligence</label>
+
+            <!-- Text area -->
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter your address"></textarea>
+
+            <!-- Buttons -->
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+            <button type="button">Cancel</button>
+        </form>
+    </main>
+</body>
+</html>

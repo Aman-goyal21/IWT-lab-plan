@@ -1,0 +1,8 @@
+Experiment No. 14
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Concepts Used:
+- Flex container properties: display: flex, flex-direction (row/column), flex-wrap: wrap, justify-content, align-items, gap.
+- Flex item sizing: flex: 1 1 300px (flex-grow, flex-shrink, flex-basis), align-self: flex-start.
+- Equal-height card footers aligned cleanly at the bottom using flex-grow: 1 on descriptions and justify-content: space-between.

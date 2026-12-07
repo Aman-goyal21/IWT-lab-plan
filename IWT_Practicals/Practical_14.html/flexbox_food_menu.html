@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Menu - CSS Flexbox</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            padding: 30px 20px;
+        }
+        /* Header Section using Flexbox (Column Direction & Alignment) */
+        .menu-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 35px;
+            gap: 8px;
+        }
+        .menu-header h1 {
+            font-size: 32px;
+            color: #0f172a;
+        }
+        .menu-header p {
+            font-size: 16px;
+            color: #64748b;
+        }
+        /* Main Flexbox Container: Wrapping, Spacing & Justification */
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        /* Flex Items: Responsive Sizing (flex-grow, flex-shrink, flex-basis) */
+        .food-card {
+            flex: 1 1 300px;
+            max-width: 340px;
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+        .food-badge {
+            align-self: flex-start;
+            background-color: #fef3c7;
+            color: #b45309;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+        .food-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #0f172a;
+        }
+        .food-desc {
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+        /* Card Footer using Flexbox (Space-Between Alignment) */
+        .card-footer {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #f1f5f9;
+            padding-top: 14px;
+        }
+        .price {
+            font-size: 18px;
+            font-weight: 700;
+            color: #16a34a;
+        }
+        .order-btn {
+            background-color: #ea580c;
+            color: #ffffff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .order-btn:hover {
+            background-color: #c2410c;
+        }
+    </style>
+</head>
+<body>
+    <header class="menu-header">
+        <h1>Campus Bistro Menu</h1>
+        <p>Freshly prepared meals &mdash; Responsive Flexbox Layout</p>
+    </header>
+
+    <main class="menu-container">
+        <article class="food-card">
+            <span class="food-badge">Bestseller</span>
+            <h2 class="food-title">Paneer Tikka Wrap</h2>
+            <p class="food-desc">Char-grilled cottage cheese cubes tossed in mint chutney, crisp onions, and peppers wrapped in a warm whole-wheat flatbread.</p>
+            <div class="card-footer">
+                <span class="price">Rs. 149</span>
+                <button class="order-btn">Add to Order</button>
+            </div>
+        </article>
+
+        <article class="food-card">
+            <span class="food-badge">Chef's Special</span>
+            <h2 class="food-title">Margherita Wood-Fired Pizza</h2>
+            <p class="food-desc">Hand-stretched sourdough crust topped with San Marzano tomato sauce, fresh mozzarella, sweet basil leaves, and olive oil.</p>
+            <div class="card-footer">
+                <span class="price">Rs. 299</span>
+                <button class="order-btn">Add to Order</button>
+            </div>
+        </article>
+
+        <article class="food-card">
+            <span class="food-badge">Healthy Choice</span>
+            <h2 class="food-title">Mediterranean Quinoa Bowl</h2>
+            <p class="food-desc">Protein-rich tricolor quinoa served with roasted chickpeas, cucumber, cherry tomatoes, feta cheese, and lemon-herb dressing.</p>
+            <div class="card-footer">
+                <span class="price">Rs. 219</span>
+                <button class="order-btn">Add to Order</button>
+            </div>
+        </article>
+
+        <article class="food-card">
+            <span class="food-badge">Dessert</span>
+            <h2 class="food-title">Classic Tiramisu Cup</h2>
+            <p class="food-desc">Layers of espresso-soaked ladyfingers and whipped mascarpone cream finished with a dusting of rich dark cocoa powder.</p>
+            <div class="card-footer">
+                <span class="price">Rs. 179</span>
+                <button class="order-btn">Add to Order</button>
+            </div>
+        </article>
+    </main>
+</body>
+</html>

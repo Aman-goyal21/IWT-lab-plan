@@ -1,0 +1,8 @@
+Experiment No. 21
+Aim:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Optimization Techniques Used:
+- Image Optimization: Explicit width and height attributes to prevent Cumulative Layout Shift (CLS), plus loading="lazy" to defer offscreen gallery images.
+- Video Optimization: preload="none" and poster attribute so heavy MP4 files are not downloaded until the user clicks play.
+- CSS Optimization: Minified/compact external stylesheet (style.css) and responsive max-width: 100%; height: auto; rules for cross-device compatibility.

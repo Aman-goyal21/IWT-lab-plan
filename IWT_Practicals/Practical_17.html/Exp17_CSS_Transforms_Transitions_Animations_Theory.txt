@@ -1,0 +1,8 @@
+Experiment No. 17
+Aim:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Concepts Used:
+- @keyframes fadeDown and @keyframes pulse for entrance and continuous loop animations.
+- CSS transitions (transition: transform 0.4s ease, background 0.3s ease).
+- 2D CSS transforms: translateY(), scale(), and rotate() applied to buttons, cards, and card images on hover.

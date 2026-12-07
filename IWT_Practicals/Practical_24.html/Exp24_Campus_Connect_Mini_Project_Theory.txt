@@ -1,0 +1,8 @@
+Experiment No. 24
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Project Overview (Campus Connect):
+- Semantic HTML5 structure (<nav>, <header>, <main>, <section>, <footer>) with SEO meta description and smooth scrolling.
+- Bootstrap 5 responsive sticky navbar, 12-column grid cards (.col-md-4), list groups with badges for upcoming events, and responsive contact form.
+- Custom CSS3 transitions and hover elevation effects on course cards.

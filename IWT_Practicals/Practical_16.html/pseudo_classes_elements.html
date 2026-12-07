@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Classes and Pseudo-Elements</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f1f5f9; color: #1e293b; padding: 30px 20px; line-height: 1.6; }
+        .container { max-width: 700px; margin: 0 auto; background-color: #ffffff; padding: 30px; border-radius: 10px; }
+
+        /* ::before and ::after on heading */
+        h1::before { content: "FEATURED "; color: #4f46e5; font-size: 14px; }
+        h1::after { content: ""; display: block; width: 60%; height: 4px; background-color: #4f46e5; margin-top: 6px; }
+
+        /* ::first-letter */
+        .intro::first-letter { font-size: 36px; font-weight: bold; color: #4f46e5; }
+
+        /* ::before and ::after on quote */
+        blockquote { background-color: #f8fafc; border-left: 4px solid #4f46e5; padding: 15px 20px; margin: 20px 0; font-style: italic; }
+        blockquote::before { content: "\201C"; font-size: 24px; color: #4f46e5; }
+        blockquote::after { content: "\201D"; font-size: 24px; color: #4f46e5; }
+
+        /* :nth-child, :hover and ::before on list */
+        ul { list-style: none; margin: 20px 0; }
+        li { padding: 10px 14px; margin-bottom: 8px; border-radius: 6px; transition: transform 0.2s; }
+        li:nth-child(odd) { background-color: #f8fafc; }
+        li:nth-child(even) { background-color: #eef2ff; }
+        li:hover { transform: translateX(6px); }
+        li::before { content: "\2714 "; color: #16a34a; }
+
+        /* ::after on link */
+        a { color: #2563eb; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+        a::after { content: " \2197"; }
+
+        /* :focus, :active and ::after on form */
+        label { display: block; font-weight: bold; margin: 20px 0 8px; }
+        label::after { content: " *"; color: #dc2626; }
+        input { padding: 10px; border: 2px solid #cbd5e1; border-radius: 6px; width: 70%; }
+        input:focus { border-color: #4f46e5; outline: none; }
+        button { padding: 10px 20px; background-color: #4f46e5; color: white; border: none; border-radius: 6px; cursor: pointer; }
+        button::after { content: " \2192"; }
+        button:hover { background-color: #4338ca; }
+        button:active { transform: scale(0.97); }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Mastering CSS Selectors</h1>
+        <p class="intro">
+            Pseudo-classes and pseudo-elements let us style element states and add
+            decorative content using only CSS, without changing the HTML.
+        </p>
+
+        <blockquote>Clean HTML with expressive CSS keeps content easy to maintain.</blockquote>
+
+        <ul>
+            <li>States using :hover, :focus and :active</li>
+            <li>Structural styling using :nth-child</li>
+            <li>Generated content with ::before and ::after</li>
+            <li>Text styling with ::first-letter</li>
+        </ul>
+
+        <p>Read more on <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></p>
+
+        <form action="#" method="post">
+            <label for="email">Subscribe for CSS Tips</label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+    </main>
+</body>
+</html>

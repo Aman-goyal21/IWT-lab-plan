@@ -1,0 +1,9 @@
+Experiment No. 4
+Aim:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Concepts Used:
+- Unordered lists (<ul>, <li>) for course overview and external resource links.
+- Ordered lists (<ol>) with nested unordered lists (<ul>) for structured module-wise syllabus breakdown.
+- HTML tables (<table>, <tr>, <th>, <td>) with CSS border-collapse for the CAT1-CAT5 evaluation scheme.
+- In-page navigation links (<nav>) and external resource hyperlinks.

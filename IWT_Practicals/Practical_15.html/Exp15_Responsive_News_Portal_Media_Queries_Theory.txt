@@ -1,0 +1,9 @@
+Experiment No. 15
+Aim:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Concepts Used:
+- Mobile-first CSS architecture (single-column stack by default).
+- Viewport units (vw, vh) for fluid widths and hero banner height.
+- Relative units (rem, em) scaling dynamically with root html font-size.
+- Media queries at tablet breakpoint (@media (min-width: 768px)) for 2-column news grid and desktop breakpoint (@media (min-width: 1024px)) for main + sidebar layout.

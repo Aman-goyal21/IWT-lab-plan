@@ -1,0 +1,9 @@
+Experiment No. 23
+Aim:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Maintenance Checklist Implemented:
+1. Updated webpage announcements and content sections.
+2. Verified all hyperlinks and relative asset paths (e.g., Chitkara University link).
+3. Validated HTML5 and CSS3 compliance.
+4. Verified keyboard focus outlines (a:focus, button:focus), ARIA status live region (role="status"), and responsive viewport scaling.

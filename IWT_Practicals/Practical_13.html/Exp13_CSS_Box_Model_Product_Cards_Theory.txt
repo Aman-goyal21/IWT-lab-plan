@@ -1,0 +1,8 @@
+Experiment No. 13
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Concepts Used:
+- Universal box-sizing: border-box so padding and borders are included inside total width/height.
+- Card dimensions (width: 280px, height: auto), outer spacing (margin: 10px), inner spacing (padding: 20px), border (2px solid), and border-radius.
+- Gradient backgrounds (linear-gradient) for card headers and button styling.

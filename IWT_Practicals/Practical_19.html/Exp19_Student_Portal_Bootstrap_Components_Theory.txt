@@ -1,0 +1,9 @@
+Experiment No. 19
+Aim:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Concepts Used:
+- Responsive Bootstrap Navbar (.navbar-expand-lg, .navbar-toggler, .collapse.navbar-collapse) powered by bootstrap.bundle.min.js.
+- Dashboard metric cards (.card, .card-body, .h-100) displaying CGPA, Attendance, and Credits.
+- Nested grid layout separating Enrolled Courses (.col-lg-7) from the Help Desk Form (.col-lg-5).
+- Bootstrap form controls (.form-label, .form-control, .form-select) and button variants (.btn-primary, .btn-secondary, .btn-outline-primary, .btn-outline-light).

@@ -1,0 +1,8 @@
+Experiment No. 20
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Debugging & Fixes Applied:
+- Fixed broken navigation anchor links by matching href="#home", "#about", "#courses", "#contact" with exact section id attributes.
+- Corrected layout alignment using box-sizing: border-box, Flexbox centering (display: flex; justify-content: center), and responsive card wrapping (.cards with flex: 1 1 250px).
+- Validated clean HTML5 semantic tags (<header>, <nav>, <main>, <section>, <footer>) and valid CSS3 syntax with W3C Markup & CSS Validators.

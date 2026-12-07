@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College of Engineering</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        header, footer { background-color: #003366; color: #fff; text-align: center; padding: 15px; }
+        nav { background-color: #0055a5; }
+        nav ul { display: flex; justify-content: center; list-style: none; }
+        nav a { display: block; padding: 14px 20px; color: #fff; text-decoration: none; }
+        nav a:hover { background-color: #003366; }
+        section { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        .hero { max-width: 100%; text-align: center; background-color: #e8f0fe; }
+        .cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .card { flex: 1 1 250px; padding: 20px; border: 1px solid #ccc; border-radius: 8px; text-align: center; background-color: #f9f9f9; }
+        form { display: flex; flex-direction: column; gap: 10px; max-width: 500px; }
+        input, textarea { padding: 8px; border: 1px solid #aaa; border-radius: 4px; }
+        button { padding: 10px; background-color: #0055a5; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #003366; }
+        @media (max-width: 600px) { nav ul { flex-direction: column; text-align: center; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ABC College of Engineering</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="home" class="hero">
+            <h2>Welcome to ABC College</h2>
+            <p>Empowering students through quality education.</p>
+        </section>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>ABC College offers undergraduate and postgraduate programs.</p>
+        </section>
+        <section id="courses">
+            <h2>Courses Offered</h2>
+            <div class="cards">
+                <div class="card"><h3>B.Tech CSE</h3><p>Duration: 4 Years</p></div>
+                <div class="card"><h3>B.Tech ECE</h3><p>Duration: 4 Years</p></div>
+                <div class="card"><h3>MBA</h3><p>Duration: 2 Years</p></div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <label for="msg">Message:</label>
+                <textarea id="msg" name="msg" rows="4"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 ABC College of Engineering</p>
+    </footer>
+</body>
+</html>

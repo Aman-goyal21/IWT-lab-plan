@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout</title>
+    <style>
+        /* box-sizing applied to all elements */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; background-color: #f1f5f9; padding: 40px; text-align: center; }
+
+        /* Card: width, height, padding, border, background, margin */
+        .card {
+            display: inline-block;
+            width: 280px;
+            height: auto;
+            background-color: #ffffff;
+            border: 2px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .card-top {
+            width: 100%;
+            height: 120px;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            border: 1px solid #4338ca;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            color: #ffffff;
+            text-align: center;
+            line-height: 120px;
+            font-weight: bold;
+        }
+        h3 { color: #0f172a; margin-bottom: 8px; }
+        p { color: #475569; font-size: 14px; margin-bottom: 12px; }
+        .price { color: #16a34a; font-size: 20px; font-weight: bold; }
+        button {
+            width: 100%;
+            height: 40px;
+            padding: 10px;
+            background-color: #4f46e5;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover { background-color: #4338ca; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-top">Wireless Headphones</div>
+        <h3>Wireless Headphones</h3>
+        <p>Comfortable over-ear headphones with long battery life.</p>
+        <p class="price">Rs. 1,999</p>
+        <button type="button">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <div class="card-top">Web Design Course</div>
+        <h3>Web Design Course</h3>
+        <p>Learn HTML5, CSS3 and Bootstrap with practical projects.</p>
+        <p class="price">Rs. 999</p>
+        <button type="button">Enroll Now</button>
+    </div>
+</body>
+</html>

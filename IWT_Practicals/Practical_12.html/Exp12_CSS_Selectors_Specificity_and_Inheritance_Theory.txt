@@ -1,0 +1,11 @@
+Experiment No. 12
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Concepts Used:
+- Inheritance: font-family and color set on <body> inherit down to child elements.
+- Element Selector (p) — Specificity (0,0,1).
+- Class Selector (.highlight) — Specificity (0,1,0), overrides element selector.
+- ID Selector (#student-name) — Specificity (1,0,0), overrides both class and element selectors.
+- Attribute Selector (a[target="_blank"]).
+- Combined Selectors: Group selector (h2, h3) and Descendant selector (.profile-card ul li).

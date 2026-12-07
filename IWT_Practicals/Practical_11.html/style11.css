@@ -1,0 +1,13 @@
+/* External CSS File */
+/* ID Selector, HSL Color & Text Styling */
+#external-text {
+    color: hsl(142, 71%, 29%);
+    background-color: #dcfce7;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+    word-spacing: 5px;
+    padding: 15px;
+    border-radius: 8px;
+}

@@ -1,0 +1,9 @@
+Experiment No. 9
+Aim:
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Concepts Used:
+- Visual hierarchy and clean spacing (card-based sections with consistent padding and border-radius).
+- Clear navigation bar with hover feedback.
+- Distinct callout feedback messages (.info and .success banners with contrasting left borders).
+- Consistent form controls and interactive submit button hover states.

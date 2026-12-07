@@ -1,0 +1,11 @@
+Experiment No. 18
+Aim:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Concepts Used:
+- Bootstrap 5 CDN integration.
+- 12-column responsive grid system: .container, .row, .g-4, .col-12, .col-md-4 (equal 3-column grid), .col-lg-8 + .col-lg-4 (asymmetric main + sidebar).
+- Utility classes:
+  * Spacing: my-4, py-3, p-4, p-md-5, gap-3
+  * Flexbox: d-flex, justify-content-between, align-items-center, flex-column, flex-grow-1
+  * Colors, Borders & Shadows: bg-light, bg-dark, bg-primary, text-white, rounded-3, border, shadow-sm, h-100

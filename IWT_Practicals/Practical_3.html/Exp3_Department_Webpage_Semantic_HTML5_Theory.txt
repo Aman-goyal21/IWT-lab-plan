@@ -1,0 +1,12 @@
+Experiment No. 3
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Concepts Used:
+- <header>: Introduces the department title and tagline.
+- <nav>: Contains navigation links to sections of the page.
+- <main>: Encloses the primary page content.
+- <section>: Groups thematic content (About, Courses Offered, Our Faculty).
+- <article>: Represents self-contained entries for individual courses and faculty profiles.
+- <aside>: Displays complementary sidebar notices and quick links.
+- <footer>: Contains contact details, copyright notice, and back-to-top navigation.

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 11 - Inline, Internal & External CSS</title>
+
+    <!-- 1. External CSS Link -->
+    <link rel="stylesheet" href="style11.css">
+
+    <!-- 2. Internal CSS -->
+    <style>
+        /* Element Selector & Units (px, rem) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            background-color: #f8fafc;
+            margin: 30px;
+        }
+
+        /* Class Selector, RGB Color & Typography */
+        .internal-box {
+            color: rgb(30, 64, 175);
+            background-color: #e0e7ff;
+            font-size: 1.15rem;
+            line-height: 1.7;
+            text-align: justify;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 3. Inline CSS (Hex Color, Text Alignment, Transform & Spacing) -->
+    <h1 style="color: #dc2626; text-align: center; text-transform: uppercase; letter-spacing: 2px; font-size: 28px;">
+        CSS Styling Demonstration
+    </h1>
+
+    <p class="internal-box">
+        This paragraph is styled using <strong>Internal CSS</strong>. It demonstrates a class selector,
+        relative font sizing (rem), RGB color values, line height, and justified text alignment.
+    </p>
+
+    <p id="external-text">
+        This paragraph is styled using <strong>External CSS</strong>. It demonstrates an ID selector,
+        HSL color values, font weight, text decoration, and word spacing.
+    </p>
+</body>
+</html>
